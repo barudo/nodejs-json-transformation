@@ -1,0 +1,13 @@
+{
+  "name": "nodejs-json-transformation",
+  "version": "1.0.0",
+  "description": "WooCommerce order transformation using node-json-transform",
+  "main": "transformOrder.js",
+  "scripts": {
+    "test": "node test.js"
+  },
+  "dependencies": {
+    "node-json-transform": "^1.1.2"
+  },
+  "devDependencies": {}
+}
